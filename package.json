@@ -1,0 +1,31 @@
+{
+  "name": "podcast-rag-node",
+  "version": "1.0.0",
+  "description": "Sistema per scaricare podcast, trascriverli e creare un RAG",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["podcast", "rag", "whisper", "langchain"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/community": "^0.0.10",
+    "@langchain/openai": "^0.0.10",
+    "chromadb": "^1.7.3",
+    "dotenv": "^16.3.1",
+    "fluent-ffmpeg": "^2.1.2",
+    "inquirer": "^9.2.12",
+    "langchain": "^0.0.212",
+    "node-fetch": "^3.3.2",
+    "openai": "^4.24.1",
+    "ora": "^8.0.1",
+    "youtube-dl-exec": "^2.4.17",
+    "ytdl-core": "^4.11.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5"
+  }
+}
